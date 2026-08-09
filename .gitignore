@@ -1,0 +1,28 @@
+# Secretos — nunca subir
+secrets.yaml
+*.token
+ha_token*
+
+# Artefactos de compilación de ESPHome
+.esphome/
+build/
+*.bin
+*.elf
+*.map
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editores y sistema
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Temporales
+*.log
+*.tmp
+__pycache__/
