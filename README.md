@@ -85,3 +85,5 @@ y cuerpo con la brida v0.10.2 roscada a los separadores M3 de la placa.
 
 Material pensado para formación tecnológica en microcontroladores (ESP32, ESPHome,
 LVGL, integración domótica). Empieza por [docs/01-arquitectura.md](docs/01-arquitectura.md).
+
+[Curso completo](https://https://expega.es/curso-lvgl/)
